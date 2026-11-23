@@ -1,6 +1,6 @@
 # Priceline Pharmacy Pacific Fair
 
-Last updated: 16 November 2026
+Last updated: 23 November 2026
 
 > An independently owned Priceline Pharmacy franchise store on the ground floor of Pacific Fair Shopping Centre, Broadbeach, open 7 days. Scripts ready in minutes, walk-in vaccinations, pharmacist consultations and beauty advice, with the GPs of Help Medical, an independent general practice located inside our store.
 
@@ -168,6 +168,7 @@ Last updated: 16 November 2026
 - [Starting a new medicine? Questions to ask your pharmacist](https://pricelinepacificfair.com.au/questions-to-ask-about-a-new-medicine/): What it's for, how to take it, missed doses, side effects, and whether it's safe with your other medicines, alcohol and driving: what to ask before you start.
 - [What can a pharmacist treat in Queensland without a GP?](https://pricelinepacificfair.com.au/what-can-a-pharmacist-treat-queensland/): Trained Queensland pharmacists can treat UTIs, offer contraception consultations and help with reflux, ear infections, school sores, eczema, acne and shingles.
 - [Why your pharmacist asks questions (and sometimes for ID)](https://pricelinepacificfair.com.au/why-pharmacists-ask-questions/): How medicines are grouped in Australia, why pharmacists ask who it's for, why some cold and flu tablets need photo ID, and the rules on early repeats.
+- [Your rights at the pharmacy counter: privacy and choice](https://pricelinepacificfair.com.au/your-rights-at-the-pharmacy/): The Charter of Healthcare Rights at the counter: privacy when you describe symptoms, how your information is protected, generic or brand, and giving feedback.
 
 ### Vaccinations
 - [Flu season in Queensland: when to get your flu shot](https://pricelinepacificfair.com.au/when-to-get-flu-shot-queensland/): When to get your flu shot in Queensland before the winter peak, who may get it free, side effects and what to expect. Walk-in flu shots at Pacific Fair.
