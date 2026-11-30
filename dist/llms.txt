@@ -1,6 +1,6 @@
 # Priceline Pharmacy Pacific Fair
 
-Last updated: 23 November 2026
+Last updated: 30 November 2026
 
 > An independently owned Priceline Pharmacy franchise store on the ground floor of Pacific Fair Shopping Centre, Broadbeach, open 7 days. Scripts ready in minutes, walk-in vaccinations, pharmacist consultations and beauty advice, with the GPs of Help Medical, an independent general practice located inside our store.
 
@@ -37,7 +37,7 @@ Last updated: 23 November 2026
 - Email: info@pricelinepf.com.au (general), pharmacy@pricelinepf.com.au (prescriptions)
 - Opening hours: Monday to Wednesday: 8am – 5:30pm; Thursday: 8am – 9pm; Friday: 8am – 5:30pm; Saturday: 9am – 5:30pm; Sunday: 9:30am – 4:30pm. Open on every Queensland public holiday except Christmas Day, Good Friday and Anzac Day; public holiday hours vary and are published on the Google Business Profile (dates: https://pricelinepacificfair.com.au/public-holiday-hours/).
 - Overseas visitors: most international cards accepted, including UnionPay (for Alipay, check at the counter). GST can usually be claimed back through the Tourist Refund Scheme on purchases of AU$300 or more (GST included) made within 60 days of leaving Australia. Buying vitamins in bulk? Contact us before you visit: we may be able to offer a discount and help arrange postage. Staff speak English and use a translation app.
-- Christmas and New Year hours: Fri 27 Nov (Black Friday) 8am – 7pm; Fri 18 Dec 8am – 7pm; Sat 19 Dec 9am – 7pm; Sun 20 Dec 9am – 6pm; Mon 21 Dec 8am – 9pm; Tue 22 Dec 8am – 9pm; Wed 23 Dec 8am – midnight; Thu 24 Dec (Christmas Eve) 8am – 6pm; Fri 25 Dec (Christmas Day) Closed; Sat 26 Dec (Boxing Day) 8am – 6pm; Sun 27 Dec 9am – 6pm; Mon 28 Dec (public holiday) 10am – 5pm; Tue 29 Dec 8am – 5:30pm; Wed 30 Dec 8am – 5:30pm; Thu 31 Dec (New Year’s Eve) 8am – 9pm; Fri 1 Jan (New Year’s Day) 10am – 5pm.
+- Christmas and New Year hours: Fri 18 Dec 8am – 7pm; Sat 19 Dec 9am – 7pm; Sun 20 Dec 9am – 6pm; Mon 21 Dec 8am – 9pm; Tue 22 Dec 8am – 9pm; Wed 23 Dec 8am – midnight; Thu 24 Dec (Christmas Eve) 8am – 6pm; Fri 25 Dec (Christmas Day) Closed; Sat 26 Dec (Boxing Day) 8am – 6pm; Sun 27 Dec 9am – 6pm; Mon 28 Dec (public holiday) 10am – 5pm; Tue 29 Dec 8am – 5:30pm; Wed 30 Dec 8am – 5:30pm; Thu 31 Dec (New Year’s Eve) 8am – 9pm; Fri 1 Jan (New Year’s Day) 10am – 5pm.
 - Google rating: 4.6 from 164 Google reviews (checked 29 October 2026). A selection of reviews: https://pricelinepacificfair.com.au/reviews/
 - Owner and pharmacist: Jason Markey, BPharmSci, MPharm, Ahpra registration PHA0001976405. Independently owned Priceline Pharmacy franchise store, opened 2009.
 - Every advice article is reviewed by Jason Markey before it's published: https://pricelinepacificfair.com.au/about-us/jason-markey/ (how we write and check articles: https://pricelinepacificfair.com.au/editorial-policy/)
@@ -100,6 +100,7 @@ Last updated: 23 November 2026
 - [Cold sores and the sun: triggers and what helps](https://pricelinepacificfair.com.au/cold-sore-sun-trigger/): Can the sun trigger a cold sore? Why UV sets them off, SPF lip balm for Gold Coast beach days, what to do at the first tingle and when to see a GP.
 - [Common cold remedies: myths, facts and what helps](https://pricelinepacificfair.com.au/common-cold-remedies/): Common cold remedies that ease symptoms, cold vs flu, why antibiotics don't help, and safe options for kids. Advice from our Pacific Fair pharmacists.
 - [Constipation relief: a pharmacist’s checklist](https://pricelinepacificfair.com.au/constipation-relief/): Constipation relief that works: fibre, fluids, toilet position and laxative types explained, plus tips for Gold Coast holidays and when to see a GP.
+- [Dry cough vs chesty cough: what helps each](https://pricelinepacificfair.com.au/dry-cough-vs-chesty-cough/): A dry cough is tickly; a chesty cough brings up mucus. Which medicines suit each, what helps at home, why some now need a script, and what's safe for kids.
 - [Dry skin remedies: a pharmacist’s checklist](https://pricelinepacificfair.com.au/dry-skin-remedies/): Dry skin treatment and remedies: shower habits, choosing a moisturiser and when to see a GP. Tips for skin dried out by Gold Coast sun, salt water and air-con.
 - [Ear piercing aftercare: how to look after a new piercing](https://pricelinepacificfair.com.au/ear-piercing-aftercare/): How to clean a new ear piercing, how long it takes to heal, when you can change earrings or swim, and the signs of infection. From our Pacific Fair team.
 - [Eczema in summer: keeping flare-ups under control](https://pricelinepacificfair.com.au/eczema-summer/): Eczema in summer myths vs facts: heat, sweat, pool and beach swimming, sunscreen for sensitive skin and when to see a GP, for humid Gold Coast weather.
