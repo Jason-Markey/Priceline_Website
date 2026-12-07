@@ -1,6 +1,6 @@
 # Priceline Pharmacy Pacific Fair
 
-Last updated: 30 November 2026
+Last updated: 7 December 2026
 
 > An independently owned Priceline Pharmacy franchise store on the ground floor of Pacific Fair Shopping Centre, Broadbeach, open 7 days. Scripts ready in minutes, walk-in vaccinations, pharmacist consultations and beauty advice, with the GPs of Help Medical, an independent general practice located inside our store.
 
@@ -97,6 +97,7 @@ Last updated: 30 November 2026
 - [Bluebottle sting treatment: what to do (and what not to do)](https://pricelinepacificfair.com.au/bluebottle-sting-treatment/): Stung by a bluebottle on the Gold Coast? Step-by-step first aid from Australian guidelines, myths to ignore (vinegar, urine) and when to call 000.
 - [Can you drink alcohol while taking antibiotics?](https://pricelinepacificfair.com.au/alcohol-and-antibiotics/): Only a few antibiotics react badly with alcohol, and we label those boxes. Why drinking can still slow your recovery, and how to plan around party season.
 - [Can you take paracetamol and ibuprofen together?](https://pricelinepacificfair.com.au/paracetamol-and-ibuprofen-together/): Yes, most adults can take them together or alternate them, including Panadol and Nurofen. How to time doses, daily limits and who should skip ibuprofen.
+- [Chafing in summer: how to prevent and soothe it](https://pricelinepacificfair.com.au/chafing-prevention-treatment/): Chafing on your thighs, underarms or under your breasts? Why heat and humidity make it worse, how to prevent it, how to soothe sore skin and when to see a GP.
 - [Cold sores and the sun: triggers and what helps](https://pricelinepacificfair.com.au/cold-sore-sun-trigger/): Can the sun trigger a cold sore? Why UV sets them off, SPF lip balm for Gold Coast beach days, what to do at the first tingle and when to see a GP.
 - [Common cold remedies: myths, facts and what helps](https://pricelinepacificfair.com.au/common-cold-remedies/): Common cold remedies that ease symptoms, cold vs flu, why antibiotics don't help, and safe options for kids. Advice from our Pacific Fair pharmacists.
 - [Constipation relief: a pharmacist’s checklist](https://pricelinepacificfair.com.au/constipation-relief/): Constipation relief that works: fibre, fluids, toilet position and laxative types explained, plus tips for Gold Coast holidays and when to see a GP.
@@ -204,6 +205,7 @@ Last updated: 30 November 2026
 - [Gastro in kids: how to keep them hydrated and when to worry](https://pricelinepacificfair.com.au/gastro-in-kids-hydration/): Small sips often, even if they're vomiting: using oral rehydration solution (frozen into ice blocks), signs of dehydration and Queensland childcare rules.
 - [Paracetamol and ibuprofen for kids: doses, timing and safety](https://pricelinepacificfair.com.au/childrens-paracetamol-ibuprofen/): Dose by weight, not age: how often to give children's paracetamol and ibuprofen, the daily limits, who shouldn't have ibuprofen, and whether to give both.
 - [Sun protection for babies: what's safe under 12 months](https://pricelinepacificfair.com.au/baby-sun-protection/): Queensland's UV Index is 3 or above all year, so babies need shade, clothing and hats. Why sunscreen waits until 6 months, and how to cover a pram safely.
+- [The 2am medicine cabinet: what to have before your child gets sick](https://pricelinepacificfair.com.au/childrens-medicine-cabinet-checklist/): What to stock before your child gets sick: a digital thermometer, the right-strength pain relief, rehydration solution, saline drops and an emergency card.
 - [Threadworms: how to treat the whole family and stop reinfection](https://pricelinepacificfair.com.au/threadworms-treatment/): Treat everyone in the house at once, even people without symptoms, and usually repeat in one to two weeks. The hygiene steps that stop eggs reinfecting you.
 
 ### Hair & scalp
