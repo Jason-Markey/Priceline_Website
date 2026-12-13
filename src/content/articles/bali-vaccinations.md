@@ -1,9 +1,9 @@
 ---
-title: "Vaccinations for Bali: what Australians need before they go"
-description: "No vaccines are needed to enter Bali, but measles, hepatitis A and typhoid are worth having. When rabies and JE vaccines make sense, and avoiding Bali belly."
-seoTitle: "Vaccines for Bali from Australia: what you need to know"
+title: "Bali vaccinations: what Australians need before they go"
+description: "Do you need vaccinations for Bali? None are required to enter, but measles, hepatitis A and typhoid are worth having, plus rabies and JE for some trips."
+seoTitle: "Bali vaccinations from Australia: what you need to know"
 publishDate: 2026-10-17
-modifiedDate: 2026-10-28
+modifiedDate: 2026-12-14
 category: travel
 author: "Priceline Pharmacy Pacific Fair team"
 reviewer: "Jason Markey"
@@ -30,7 +30,7 @@ references:
     url: "https://www.fitfortravel.nhs.uk/destinations/asia-east/indonesia"
 draft: false
 ---
-You don't need any vaccines to enter Bali from Australia, but a few are well worth having. Make sure you're up to date with measles (MMR) and tetanus, and talk to a pharmacist or travel doctor about hepatitis A and typhoid, which spread through food and water. Depending on how long you're going and what you'll be doing, rabies, Japanese encephalitis (JE) and hepatitis B vaccines may also be worth it. Try to start 6 to 8 weeks before you fly.
+You don't need any vaccines to enter Bali from Australia, but a few are well worth having. Make sure you're up to date with measles (MMR) and tetanus, and talk to a pharmacist or travel doctor about hepatitis A and typhoid, which spread through food and water. Depending on how long you're going and what you'll be doing, rabies, Japanese encephalitis (JE) and hepatitis B vaccines may also be worth it. Try to start 6 to 8 weeks before you fly, but if you're leaving sooner, come in anyway.
 
 Our pharmacist immunisers at Priceline Pharmacy Pacific Fair give most of these vaccines, for anyone aged 5 and over. Walk in or book a time, and see our [travel health](/travel-health/) page for how it works.
 
@@ -83,7 +83,7 @@ We don't give the rabies vaccine at Pacific Fair. If it sounds right for your tr
 
 ## Japanese encephalitis
 
-JE is a virus spread by mosquitoes. The Handbook notes it's present in eastern Indonesia, including Bali, and recommends the vaccine for people spending a month or more in areas where it's found. It may also be worth it for shorter trips in the wet season, or if you'll spend a lot of time outdoors. Smartraveller reports that Australians have come home from Bali with JE and dengue.
+JE is a virus spread by mosquitoes. The Handbook notes it's present in eastern Indonesia, including Bali, and recommends the vaccine for people spending a month or more in areas where it's found. It may also be worth it for shorter trips in the wet season, or if you'll spend a lot of time outdoors. Bali's wet season falls over the Australian summer, so ask about JE if you're going over the holidays. Smartraveller reports that Australians have come home from Bali with JE and dengue.
 
 Depending on the type, the JE vaccine is a single dose or a 2-dose course. We can give it at Pacific Fair.
 

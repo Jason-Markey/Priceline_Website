@@ -1,7 +1,7 @@
 ---
 title: "Can you drink alcohol while taking antibiotics?"
-description: "Only a few antibiotics react badly with alcohol, and we label those boxes. Why drinking can still slow your recovery, and how to plan around party season."
-seoTitle: "Alcohol and antibiotics | Priceline Pacific Fair"
+description: "It depends on the antibiotic. A few react badly with alcohol and carry a warning label, and you may need to wait 2 to 3 days after the last dose."
+seoTitle: "Can you drink alcohol on antibiotics? A pharmacist explains"
 publishDate: 2026-10-10
 modifiedDate: 2026-10-29
 category: health-advice
