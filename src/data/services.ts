@@ -121,7 +121,7 @@ export const services: Service[] = [
   {
     slug: 'medication-packing',
     name: 'Medication packing (Webster packs)',
-    short: 'Your medicines sorted by day and time in weekly blister packs.',
+    short: 'Your medicines sorted by day and time in weekly blister packs. Free for concession and health care card holders.',
     group: 'pharmacy',
     image: 'dispensary.jpg',
     icon: 'medication-packing',
