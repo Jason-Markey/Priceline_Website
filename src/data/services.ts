@@ -79,13 +79,12 @@ export const services: Service[] = [
     atAGlance: {
       what: 'The seasonal influenza vaccine, given by a pharmacist immuniser.',
       who: 'Ages 5 and over. Free for people 65 and over, pregnant women, children under 5 (via Help Medical), Aboriginal and Torres Strait Islander people, and people with certain medical conditions.',
-      cost: 'Free for eligible people under the NIP, with no service fee, and for all Queenslanders while the Queensland Government’s free flu vaccine program runs (usually autumn and winter). Otherwise $24.95.',
+      cost: 'Free for eligible people under the NIP, with no service fee, and for all Queenslanders while the Queensland Government’s free flu vaccine program runs (usually autumn and winter). Otherwise a private fee applies; you’ll see the price when you book.',
       time: 'About 20 minutes including the wait afterwards.',
       booking: 'Walk in, or book a time.',
       howToBook: 'Book online or ask at the counter.',
     },
     related: ['vaccination-information', 'whooping-cough-vaccine', 'travel-health'],
-    price: 24.95,
   },
   {
     slug: 'whooping-cough-vaccine',
