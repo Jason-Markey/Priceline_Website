@@ -16,11 +16,11 @@ import helpMedicalPhoto from '../assets/images/help-medical-reception.jpg';
 import icoVacc from '../assets/icons/vaccinations.png';
 import icoDoctor from '../assets/icons/doctor.png';
 import icoPacking from '../assets/icons/medication-packing.png';
-import icoEar from '../assets/icons/ear-piercing.png';
-import icoPassport from '../assets/icons/passport-photos.png';
+import icoScripts from '../assets/icons/priceline-app.png';
+import icoSkin from '../assets/icons/cosmetics.png';
+import icoFragrance from '../assets/icons/fragrance.png';
 import icoUti from '../assets/icons/uti-treatment.png';
 import icoConsult from '../assets/icons/contraception-consult.png';
-import icoCollect from '../assets/icons/click-and-collect.png';
 
 // Christmas and New Year trading still ahead: a one-line pointer under the hours cards
 const xmas = upcomingSpecialHours();
@@ -30,19 +30,21 @@ const giftGuide = brisbaneDate() <= '2026-12-24';
 
 const title = 'Priceline Pharmacy Pacific Fair | Broadbeach Chemist, 7 Days';
 const description =
-  'Your local chemist at Pac Fair, Broadbeach, open 7 days. Scripts ready in minutes, walk-in vaccinations, GPs in store, ear piercing and passport photos.';
+  'Your local chemist at Pac Fair, Broadbeach, open 7 days. Scripts in minutes, free Webster packs with a concession card, walk-in vaccines and GPs in store.';
 
-// Home services grid: the eight services people search for most (Search Console, Oct 2026), in the same
-// tile and hexagon-icon style as the original site. Every tile links internally; the rest are on /pharmacy-services/.
+// Home services grid: led by what the pharmacy most wants locals and visitors to come in for (Jason, 16 Dec 2026):
+// scripts, Webster packs, vaccinations and the GPs first, then the products people walk in for, then consultations.
+// Ear piercing, passport photos and Click & Collect are linked in the intro line above the tiles instead.
+// Same tile and hexagon-icon style as the original site. Every tile links internally; the rest are on /pharmacy-services/.
 const tiles = [
-  { slug: 'ear-piercings', label: 'Ear piercing', icon: icoEar, cta: 'About ear piercing' },
+  { slug: 'prescriptions', label: 'Prescriptions', icon: icoScripts, cta: 'About prescriptions' },
+  { slug: 'medication-packing', label: 'Medication packing', icon: icoPacking, cta: 'About medication packing' },
   { slug: 'vaccination-information', label: 'Walk-in vaccinations', icon: icoVacc, cta: 'About vaccinations' },
   { slug: 'help-medical', label: "Doctor's appointment", icon: icoDoctor, cta: 'About Help Medical' },
-  { slug: 'passport-photos', label: 'Passport photos', icon: icoPassport, cta: 'About passport photos' },
+  { slug: 'skincare-tanning', label: 'Sun care & skincare', icon: icoSkin, cta: 'About sun care & skincare' },
+  { slug: 'fragrance', label: 'Perfume & gifts', icon: icoFragrance, cta: 'About perfume & gifts' },
   { slug: 'uti-treatment', label: 'UTI treatment', icon: icoUti, cta: 'About UTI treatment' },
   { slug: 'contraception-consultations', label: 'Contraception consults', icon: icoConsult, cta: 'About contraception' },
-  { slug: 'click-and-collect', label: 'Click & Collect', icon: icoCollect, cta: 'About Click & Collect' },
-  { slug: 'medication-packing', label: 'Medication packing', icon: icoPacking, cta: 'About medication packing' },
 ];
 
 const faqs = [
@@ -139,7 +141,7 @@ const faqs = [
   <section class="section section--white" data-cta-location="tiles">
     <div class="container">
       <h2>What we can help with</h2>
-      <p class="intro">Most of our services are walk-in, so there’s no need to book. We also offer <a href="/travel-health/">travel vaccines</a>, <a href="/sick-leave-certificates/">sick leave certificates</a> and <a href="/emergency-contraception/">emergency contraception</a>, and you can have <a href="/blood-tests/">blood tests</a> at the QML Pathology collection room inside Help Medical. See the <a href="/pharmacy-services/">full list of pharmacy services</a>.</p>
+      <p class="intro">Most of our services are walk-in, so there’s no need to book. We also do <a href="/ear-piercings/">ear piercing</a>, <a href="/passport-photos/">passport photos</a> and <a href="/click-and-collect/">Click &amp; Collect</a>, and offer <a href="/travel-health/">travel vaccines</a>, <a href="/sick-leave-certificates/">sick leave certificates</a> and <a href="/emergency-contraception/">emergency contraception</a>, and you can have <a href="/blood-tests/">blood tests</a> at the QML Pathology collection room inside Help Medical. See the <a href="/pharmacy-services/">full list of pharmacy services</a>.</p>
       <ul class="tiles">
         {tiles.map((t) => {
           const s = serviceBySlug(t.slug)!;
