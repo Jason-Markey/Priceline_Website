@@ -84,7 +84,7 @@ A change of box can be confusing, especially if you take several medicines. A fe
 - **Read the active ingredient, not just the brand name.** healthdirect warns that some medicines contain the same active ingredient but have different brand names. Taking two of them together can lead to an accidental overdose. For example, two pain relievers with different names might both contain paracetamol.
 - **Consider sticking with one brand.** If you take many medicines, healthdirect suggests this to avoid confusion. Let your pharmacist know each time you fill your script.
 - **Keep an up-to-date medicines list.** healthdirect recommends a current list showing what each medicine is for, the dose and when to take it.
-- **Use a dose pack.** healthdirect notes that pharmacy-prepared blister packs, also called Webster packs, help you take the right medicines at the right time. Our [Webster pack service](/medication-packing/) sorts your doses by day and time, whatever brand is inside.
+- **Use a dose pack.** healthdirect notes that pharmacy-prepared blister packs help you take the right medicines at the right time. Our [medication packing service](/medication-packing/) sorts your doses by day and time, whatever brand is inside.
 - **Book a medication review.** A [medication review](/medication-reviews/) with our pharmacists is a good time to check which medicines are which (free for Medicare card holders).
 
 ## How do you ask for a generic?

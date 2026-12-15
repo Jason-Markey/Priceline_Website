@@ -11,6 +11,8 @@ DIST = pathlib.Path('dist')
 BLOCKED = [
     'healthengine', 'servicebookings', 'audiology-services', 'wp-content', 'wp-admin',
     'testimonial', 'guaranteed', 'miracle', 'clinically proven', 'dermatologist recommended', 'dermatologist-recommended',
+    # Webster-pak is a Manrex (Webstercare) trade mark: say 'medication packs' or 'blister packs' (Jason, 16 Dec 2026)
+    'webster',
 ]
 # Medicines the public may not be advertised: Schedule 4 and 8, and Schedule 3 apart from the Appendix H ones in
 # APPENDIX_H below, plus product types and narrow classes that point to them. Checked in everything published: text,

@@ -44,6 +44,8 @@ Rules that must hold on every page (the build check enforces most of them):
   even when Queensland Health doesn't reimburse the pharmacy (Jason, 25 Oct 2026).
   We don't give rabies, dengue, yellow fever or polio vaccines (Jason, 17 and 26 Oct 2026). Travel vaccines we do give:
   hepatitis A and B, typhoid, cholera, Japanese encephalitis, plus whooping cough and meningococcal (Jason, 26 Oct 2026). Vaccine brand names are blocked words.
+- Never write "Webster" or "Webster-pak" (a Manrex/Webstercare trade mark). The service is "medication packing" and the
+  packs are "medication packs" or "blister packs" (Jason, 16 Dec 2026). "Webster" is a blocked word.
 - We don't compound medicines (Jason, 17 Oct 2026).
 - Hormonal contraception consultations are for ongoing (long-term) contraception: $35, and the pharmacist issues a script if
   appropriate. Call first, as trained pharmacists are usually available Monday to Friday (Jason, 27 Oct 2026).

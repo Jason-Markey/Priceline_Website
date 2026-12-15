@@ -31,7 +31,7 @@ Moving your prescriptions to a new pharmacy is free, and you don't need your doc
 | eScript tokens your old pharmacy holds for you | Ask them to send the tokens to your phone. |
 | Paper repeats on file at your old pharmacy | Ask for them back, then bring them in. |
 | Your PBS Safety Net spending this year | Ask your old pharmacy for a printout, or use form PB240. |
-| Medication packs (Webster packs) | Talk to us before your current packs run out. |
+| Medication packs | Talk to us before your current packs run out. |
 
 ## Step by step: moving your scripts to us
 

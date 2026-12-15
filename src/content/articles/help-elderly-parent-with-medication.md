@@ -52,7 +52,7 @@ When someone takes 5 or more medicines, this is called polypharmacy. According t
 
 ## "Ask about a medication pack"
 
-If your parent is having trouble remembering what to take and when, a pharmacy-packed medication pack can make things simpler. These are sometimes called blister packs or Webster packs. The pharmacist sorts each dose into a sealed compartment marked with the day and time, so it's easy to see whether a dose has been taken.
+If your parent is having trouble remembering what to take and when, a pharmacy-packed medication pack can make things simpler. These are sometimes called blister packs or dose administration aids. The pharmacist sorts each dose into a sealed compartment marked with the day and time, so it's easy to see whether a dose has been taken.
 
 Packs can suit people who:
 

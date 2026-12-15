@@ -87,7 +87,7 @@ In practice:
 
 ## How can our pharmacy help?
 
-Filling all your family's scripts with one pharmacy is the simplest way to keep your Safety Net record complete. If you or someone you care for takes several medicines, our [Webster packs](/medication-packing/) sort every dose by day and time, and they're free for concession and health care card holders.
+Filling all your family's scripts with one pharmacy is the simplest way to keep your Safety Net record complete. If you or someone you care for takes several medicines, our [medication packs](/medication-packing/) sort every dose by day and time, and they're free for concession and health care card holders.
 
 ## When to see a pharmacist or GP
 

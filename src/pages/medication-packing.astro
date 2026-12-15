@@ -5,15 +5,15 @@ import { site } from '../data/site';
 import { serviceBySlug } from '../data/services';
 import counterImg from '../assets/images/scripts-in-counter.jpg';
 const service = serviceBySlug('medication-packing')!;
-const emailHref = `mailto:${site.emailPharmacy}?subject=${encodeURIComponent('Webster pack enquiry')}`;
+const emailHref = `mailto:${site.emailPharmacy}?subject=${encodeURIComponent('Medication packing enquiry')}`;
 
 const faqs = [
   { q: 'How much does medication packing cost?', a: 'Medication packing is free for concession and health care card holders, and $5 a week for everyone else. Call us or ask at the prescription counter to get started.' },
-  { q: 'What is a Webster pack?', a: 'A Webster pack is a weekly blister pack. Each dose is sealed in its own compartment and labelled with the day and time it should be taken, so you can see at a glance what has and hasn’t been taken. Ask us if you’d like to see one.' },
+  { q: 'What is a medication pack?', a: 'A medication pack is a weekly blister pack. Each dose is sealed in its own compartment and labelled with the day and time it should be taken, so you can see at a glance what has and hasn’t been taken. Ask us if you’d like to see one.' },
   { q: 'Do I need to book to start medication packing?', a: 'No. Call us on ' + site.phone + ' or ask at the prescription counter at the back of the store, and bring in your current medicines and prescriptions.' },
   { q: 'Can a family member or carer collect my packs?', a: 'Yes. Tell us who else can collect packs or talk to us about your medicines, and we’ll note it on your profile.' },
   { q: 'What happens if my doctor changes my medicines?', a: 'Bring or send us the new prescription as soon as possible. We’ll update your packs and let you know when the new ones are ready. Please don’t push tablets out or add them to a pack yourself.' },
-  { q: 'Are Webster packs free for pensioners?', a: 'Yes, if you have a concession card. Packing is free for concession and health care card holders, including Pensioner Concession Card holders, and $5 a week for everyone else.' },
+  { q: 'Is medication packing free for pensioners?', a: 'Yes, if you have a concession card. Packing is free for concession and health care card holders, including Pensioner Concession Card holders, and $5 a week for everyone else.' },
   { q: 'Can I start by email?', a: `Yes. Email ${site.emailPharmacy} with your name (or the name of the person you care for), a phone number and a list or photos of the current medicines, and we’ll call you to set up the packs.` },
   { q: 'Do I need to bring my prescriptions?', a: 'Yes, to start. Bring in your current medicines and prescriptions, or ask your doctor to send your scripts straight to us. A pharmacist checks every medicine, dose and timing before we set up your packs.' },
 ];
@@ -21,10 +21,10 @@ const faqs = [
 
 <ServicePage
   service={service}
-  title="Webster Packs Broadbeach, Free for Concession | Priceline"
-  description="Webster packs at Priceline Pacific Fair, Broadbeach, Gold Coast. Free for concession and health care card holders, $5 a week otherwise. No appointment needed."
-  h1="Medication packing (Webster packs) at Pacific Fair"
-  lead="Yes, Priceline Pharmacy Pacific Fair in Broadbeach offers medication packing: your medicines sorted into weekly blister packs (Webster packs), with every dose labelled by day and time and checked by a pharmacist. It’s free for concession and health care card holders, and $5 a week otherwise. No appointment is needed; call us, email us or ask at the prescription counter."
+  title="Medication Packs Broadbeach, Free for Concession | Priceline"
+  description="Weekly medication blister packs at Priceline Pacific Fair, Broadbeach. Free for concession and health care card holders, $5 a week otherwise. No appointment needed."
+  h1="Medication packing (blister packs) at Pacific Fair"
+  lead="Yes, Priceline Pharmacy Pacific Fair in Broadbeach offers medication packing: your medicines sorted into weekly blister packs, with every dose labelled by day and time and checked by a pharmacist. It’s free for concession and health care card holders, and $5 a week otherwise. No appointment is needed; call us, email us or ask at the prescription counter."
   faqs={faqs}
   primaryCta={{ label: `Call ${site.phone}`, href: site.phoneHref, event: 'cta_call' }}
   secondaryCta={{ label: 'Email us to get started', href: emailHref, event: 'cta_email' }}
@@ -51,7 +51,7 @@ const faqs = [
     <li>Anyone whose medicines change often after hospital visits or specialist appointments</li>
   </ul>
 
-  <h2>Setting up Webster packs for Mum or Dad?</h2>
+  <h2>Setting up medication packs for Mum or Dad?</h2>
   <p>Blister packs make it easy to see at a glance whether today’s doses have been taken, which gives you peace of mind if you don’t live with the person you care for. You can get it started for them, even if you live out of town:</p>
   <ol>
     <li><strong>Get in touch.</strong> Call us on <a href={site.phoneHref}>{site.phone}</a>, or email <a href={emailHref}>{site.emailPharmacy}</a> with their name, a phone number and a list or photos of their current medicines.</li>
@@ -62,7 +62,7 @@ const faqs = [
   <p>Packing is free for concession and health care card holders, including Pensioner Concession Card holders.</p>
 
   <h2>Family visiting the Gold Coast?</h2>
-  <p>Over Christmas and the school holidays, lots of parents and grandparents come to stay for a few weeks. If someone staying with you usually has Webster packs, we can pack their medicines while they’re here. Bring in their medicines and scripts a few days before they need their first pack. If their scripts are kept at their usual pharmacy, see <a href="/transfer-prescriptions-new-pharmacy/">how to move prescriptions to a new pharmacy</a>.</p>
+  <p>Over Christmas and the school holidays, lots of parents and grandparents come to stay for a few weeks. If someone staying with you usually uses medication packs, we can pack their medicines while they’re here. Bring in their medicines and scripts a few days before they need their first pack. If their scripts are kept at their usual pharmacy, see <a href="/transfer-prescriptions-new-pharmacy/">how to move prescriptions to a new pharmacy</a>.</p>
 
   <h2>What happens when a medicine changes?</h2>
   <p>If a doctor changes a dose or adds a new medicine, bring or send us the new script as soon as possible. We’ll update the packs and let you know when the new ones are ready. Please don’t try to push tablets out or add them yourself.</p>

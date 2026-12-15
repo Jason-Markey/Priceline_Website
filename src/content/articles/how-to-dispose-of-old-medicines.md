@@ -113,7 +113,7 @@ Bring your unwanted medicines to our prescription counter. There's no charge, no
 If the clear-out was for someone who still takes several medicines, we can help with the next step too:
 
 - a [medication review](/medication-reviews/) with one of our pharmacists (free for Medicare card holders) to check what they take and why
-- [Webster packs](/medication-packing/), which sort each dose by day and time
+- [Medication packs](/medication-packing/), which sort each dose by day and time
 - keeping their [prescriptions](/prescriptions/) and repeats on file in one place
 
 ## When to see a pharmacist or GP

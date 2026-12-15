@@ -127,7 +127,7 @@ Keep it with you. The Better Health Channel suggests carrying your list in case 
 
 Starting something new is a good time to look at everything you take. healthdirect says taking 5 or more medicines is called polypharmacy. It suggests having your medicines checked every 6 to 12 months. You can also ask for a review any time, such as when you start or stop a medicine.
 
-Our pharmacists offer [medication reviews](/medication-reviews/), and [Webster packs](/medication-packing/) can help if you take a lot of medicines. Your GP can also refer you for a Home Medicines Review, where a pharmacist visits you at home.
+Our pharmacists offer [medication reviews](/medication-reviews/), and [medication packs](/medication-packing/) can help if you take a lot of medicines. Your GP can also refer you for a Home Medicines Review, where a pharmacist visits you at home.
 
 If you finish a course or a medicine is stopped, ask what to do with any leftovers. Here's [how to dispose of old medicines](/how-to-dispose-of-old-medicines/) for free.
 

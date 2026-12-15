@@ -114,7 +114,7 @@ healthdirect says medicine lists help make sure everyone involved in your health
 
 Keep the list on paper or in an app, and take it to appointments. Better Health Channel suggests carrying a list of your medicines and their dosage instructions in case of an emergency. Update it whenever a medicine changes.
 
-If you take several medicines, a [medication review](/medication-reviews/) with one of our pharmacists is a good time to check your list. [Webster packs](/medication-packing/) can also help, by sorting your doses by day and time.
+If you take several medicines, a [medication review](/medication-reviews/) with one of our pharmacists is a good time to check your list. [Medication packs](/medication-packing/) can also help, by sorting your doses by day and time.
 
 ## How our pharmacists can help
 
