@@ -34,7 +34,7 @@ At Priceline Pharmacy Pacific Fair, if a vaccine is free for you, we give it com
 
 ## What changed in 2026?
 
-- **COVID-19 vaccines moved onto the National Immunisation Program (NIP) on 1 October 2026.** They're now free only for older adults and some higher-risk groups (see the table below). Anyone else can choose to pay for one privately.
+- **COVID-19 vaccines moved onto the National Immunisation Program (NIP) on 1 October 2026.** They're now free only for older adults and some higher-risk groups (see the table below). Anyone else can ask their GP about a private dose: we give government-funded COVID-19 doses only.
 - **Queensland's free flu program has ended.** It ran from 1 March to 30 September 2026 and covered everyone aged 6 months and over. The flu vaccine is still free under the NIP for eligible people.
 - **A free RSV vaccine for older adults.** It's now free for people aged 75 and over, and for Aboriginal and Torres Strait Islander people aged 60 and over.
 - **Simpler pneumococcal vaccination for adults.** Since 1 July 2026, most eligible adults need just one dose of pneumococcal vaccine.
@@ -66,7 +66,7 @@ For NIP vaccines, yes: you need to have a Medicare card or be eligible for one. 
 
 Queensland's meningococcal B program is different. It isn't linked to Medicare, but it's only for Queensland residents.
 
-If you're not eligible for a free vaccine, you can still be vaccinated with us for a private fee. You'll see the current price when you book online, or ask us in store.
+If you're not eligible for a free vaccine, you can still be vaccinated with us for a private fee (except COVID-19, which we give only when it's government-funded). You'll see the current price when you book online, or ask us in store.
 
 ## Which vaccines aren't free?
 
@@ -103,7 +103,7 @@ After any vaccine, see your GP if a side effect worries you or doesn't settle. I
 
 ### Is the COVID-19 vaccine still free?
 
-Only for some people. Since 1 October 2026 it's free for people aged 65 and over, Aboriginal and Torres Strait Islander people aged 50 to 74, and adults aged 18 to 64 with a severely weakened immune system. Anyone else can choose to pay for a dose privately. Talk to us about whether a dose is worthwhile for you.
+Only for some people. Since 1 October 2026 it's free for people aged 65 and over, Aboriginal and Torres Strait Islander people aged 50 to 74, and adults aged 18 to 64 with a severely weakened immune system. We give government-funded doses only, so if you're not eligible, ask your GP about a private dose.
 
 ### Is the flu vaccine still free in Queensland?
 

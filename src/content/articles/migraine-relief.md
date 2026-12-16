@@ -73,7 +73,7 @@ Options in Australia fall into a few groups:
 | Option | Examples | Good to know |
 | --- | --- | --- |
 | Everyday pain relievers | Paracetamol, ibuprofen, aspirin, naproxen | Can help milder attacks, especially taken early. Aspirin isn’t for under 16s, and anti-inflammatories aren’t suitable for everyone |
-| Triptans (migraine-specific medicines) | Sumatriptan, zolmitriptan, rizatriptan, naratriptan, eletriptan | Some are available from a pharmacist after a consultation, others need a prescription. Not suitable for everyone, for example people with some heart or circulation conditions or a previous stroke |
+| Triptans (migraine-specific medicines) | Several kinds: your pharmacist or GP can tell you which suit you and which you can get without a prescription | Some are available from a pharmacist after a consultation, others need a prescription. Not suitable for everyone, for example people with some heart or circulation conditions or a previous stroke |
 
 **Ask your pharmacist about this product:** Pharmacist Only Medicines in this table need a pharmacist’s advice before you can buy them. If nausea is a big part of your attacks, see your GP about other options.
 

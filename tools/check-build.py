@@ -85,6 +85,22 @@ APPENDIX_H = [
     'famciclovir', 'fluconazole', 'melatonin', 'cytisine', 'adapalene', 'celecoxib', 'nystatin', 'naloxone',
 ]
 APPENDIX_H_STATEMENT = 'ask your pharmacist about this product'
+# Brands of over-the-counter sunscreens, supplements and medicines may be named (Jason, 16 Dec 2026), but any page
+# that names one must carry the advertising code's label statement. Prescription-only medicines stay blocked above.
+THERAPEUTIC_BRANDS = [
+    # sunscreens
+    'bondi sands', 'banana boat', 'neutrogena', 'invisible zinc', 'la roche-posay', 'anthelios', 'ultra violette',
+    'sunsense', 'nivea sun', 'cancer council sunscreen', 'cancer council ultra', 'cancer council kids',
+    'cancer council face', 'cancer council sensitive', 'cancer council everyday',
+    # vitamins and supplements
+    'blackmores', 'swisse', 'ostelin', 'cenovis', "nature's way", 'bio island', 'healthy care', 'elevit', 'centrum',
+    "thompson's", 'metagenics', 'bioceuticals', 'herbs of gold', "caruso's", 'fusion health', 'berocca',
+    # over-the-counter medicines
+    "lucas' papaw", 'lucas papaw', 'panadol', 'nurofen', 'voltaren', 'claratyne', 'telfast', 'zyrtec', 'codral',
+    'sudafed', 'gaviscon', 'mylanta', 'imodium', 'betadine', 'savlon', 'bepanthen', 'canesten', 'ural', 'hydralyte',
+    'strepsils', 'difflam', 'vicks', 'quick-eze', 'rennie', 'nicorette', 'nicabate', 'sudocrem',
+]
+LABEL_STATEMENT = 'always read the label and follow the directions for use'
 TITLE_RE = re.compile(r'<title>(.*?)</title>', re.S)
 H1_RE = re.compile(r'<h1[^>]*>', re.I)
 DESC_RE = re.compile(r'<meta name="description" content="([^"]*)"')
@@ -151,6 +167,11 @@ for p in pages:
     text = ' ' + STRIP_RE.sub(' ', src).lower() + ' '
     for w in find_words(BLOCKED, text):
         errors.append(f'{route}: blocked word "{w}"')
+    # therapeutic brands named on the page need the label statement somewhere on it
+    btext = ' '.join(html.unescape(text).replace('\u2019', "'").split())
+    named = find_words(THERAPEUTIC_BRANDS, btext)
+    if named and LABEL_STATEMENT not in btext:
+        errors.append(f'{route}: names {", ".join(named)} but has no "Always read the label and follow the directions for use."')
     # medicines: visible text plus titles, descriptions, alt text and structured data
     check_medicines(route, ' '.join([text, *ATTR_RE.findall(src), *LD_RE.findall(src)]))
 

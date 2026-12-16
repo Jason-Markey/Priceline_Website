@@ -132,6 +132,6 @@ Not if you're starting the course at 20 or over, unless a medical condition make
 
 ### Do I need a COVID-19 vaccine for uni?
 
-Queensland Health doesn't list COVID-19 vaccination as a placement requirement, but some programs do: Bond University asks for at least one dose, and some aged care placements may want more. Most healthy adults aged 18 to 64 can choose to pay for a dose each year.
+Queensland Health doesn't list COVID-19 vaccination as a placement requirement, but some programs do: Bond University asks for at least one dose, and some aged care placements may want more. Most healthy adults aged 18 to 64 can pay for a dose each year through their GP; we give government-funded COVID-19 doses only.
 
 Starting uni or heading out on placement soon? Walk in to Pacific Fair, or [book a vaccination](/vaccination-information/) and bring your immunisation history.

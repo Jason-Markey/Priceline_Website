@@ -44,6 +44,7 @@ Rules that must hold on every page (the build check enforces most of them):
   even when Queensland Health doesn't reimburse the pharmacy (Jason, 25 Oct 2026).
   We don't give rabies, dengue, yellow fever or polio vaccines (Jason, 17 and 26 Oct 2026). Travel vaccines we do give:
   hepatitis A and B, typhoid, cholera, Japanese encephalitis, plus whooping cough and meningococcal (Jason, 26 Oct 2026). Vaccine brand names are blocked words.
+- Paid (private) vaccine doses: yes for shingles, no for COVID-19. We give government-funded COVID-19 doses only (Jason, 16 Dec 2026).
 - Never write "Webster" or "Webster-pak" (a Manrex/Webstercare trade mark). The service is "medication packing" and the
   packs are "medication packs" or "blister packs" (Jason, 16 Dec 2026). "Webster" is a blocked word.
 - We don't compound medicines (Jason, 17 Oct 2026).
@@ -89,7 +90,10 @@ Preview locally before pushing: `npm run preview` then open http://127.0.0.1:432
   categories and blocked words) without a build. Run it after adding or editing any article.
 - To preview everything that's scheduled: `ARTICLES_AS_OF=2027-12-31 npm run build`, then rebuild normally before committing.
 - Product mentions: link to the matching range page on priceline.com.au (a `/c/` URL from the research notes), not to a
-  single product, and never name brands of therapeutic goods (medicines, sunscreens, supplements).
+  single product. Brands of over-the-counter sunscreens, supplements and medicines may be named (Jason, 16 Dec 2026),
+  but a page that names one must say "Always read the label and follow the directions for use." near the mention (the
+  footer carries it on every page as well; the build check enforces it via THERAPEUTIC_BRANDS). Never name a
+  prescription-only medicine or its brand.
 
 ## Search engines and AI assistants
 
