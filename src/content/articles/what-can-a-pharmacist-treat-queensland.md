@@ -1,6 +1,6 @@
 ---
 title: "What can a pharmacist treat in Queensland without a GP?"
-description: "Trained Queensland pharmacists can treat UTIs, offer contraception consultations and help with reflux, ear infections, school sores, eczema, acne and shingles."
+description: "What Queensland pharmacists can treat without a GP, and what we offer at Pacific Fair: UTI treatment and contraception consultations. Plus when to see a GP."
 seoTitle: "What Qld pharmacists can treat | Priceline Pacific Fair"
 publishDate: 2026-10-10
 modifiedDate: 2026-10-28

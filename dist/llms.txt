@@ -6,13 +6,14 @@ Last updated: 16 December 2026
 
 ## Key facts
 - Vaccinations (ages 5 and over): Free for eligible people under the National Immunisation Program, with no service fee.
-- Vaccines: COVID-19 vaccines are free only for eligible groups since 1 October 2026 (75+, 65–74, Aboriginal and Torres Strait Islander people 50–74, adults 18–64 with severe immunocompromise). Rabies, dengue, yellow fever and polio vaccines are not offered in store; we refer to a GP or travel clinic.
+- Vaccines: COVID-19 vaccines are free only for eligible groups since 1 October 2026 (75+, 65–74, Aboriginal and Torres Strait Islander people 50–74, adults 18–64 with severe immunocompromise). We give government-funded COVID-19 doses only; shingles can also be given for a private fee to people who aren’t eligible for a free dose. Rabies, dengue, yellow fever and polio vaccines are not offered in store; we refer to a GP or travel clinic.
 - Flu vaccination: Free for eligible people under the NIP, with no service fee, and for all Queenslanders while the Queensland Government’s free flu vaccine program runs (usually autumn and winter). Otherwise a private fee applies; you’ll see the price when you book.
 - Medication packing (weekly blister packs): Free for concession and health care card holders. $5 a week otherwise.
 - Ear piercing (ages 8 and over): $65 for both ears, including earrings and an antiseptic aftercare spray. Walk in. Second holes in the earlobe are fine; sleepers and other earrings are sold in store. No nose piercing; call first about cartilage.
 - Passport and visa photos: $25. About 10 minutes.
 - Contraception consultation: $35 consultation. Your contraception is charged separately; ask us about the cost of your option. Please call first; trained pharmacists are usually available Monday to Friday.
 - UTI treatment: $35. One fee covers the consultation and any treatment, if suitable. It isn’t covered by Medicare. No booking needed. Walk in. For women aged 18 to 65 with symptoms of an uncomplicated bladder infection.
+- Pharmacist prescribing here: UTI treatment and contraception consultations only. We don’t offer Queensland’s other pharmacist-prescribing services (for example ear infections, shingles, acne or reflux); the GPs at Help Medical can help.
 - Sick leave certificates: pharmacists issue absence from work certificates (personal or carer’s leave) for minor, short-term illnesses they can assess. Walk in on the day; certificates can’t be backdated; the consultation and certificate cost $35. Some universities and TAFE courses don’t accept pharmacist certificates for assessments.
 - Parking: 4 hours of free parking at Pacific Fair each day.
 - Delivery: Everyday health, beauty and wellbeing products delivered through Uber Eats. Prescription medicines can’t be delivered this way.
@@ -169,7 +170,7 @@ Last updated: 16 December 2026
 - [Medicine out of stock? What happens in a shortage](https://pricelinepacificfair.com.au/medicine-shortages-what-to-do/): A national shortage or a short delay at one pharmacy? How to check the TGA shortage list, what a pharmacist can substitute, and how to avoid running out.
 - [PBS Safety Net 2026: thresholds, tracking and what you pay after](https://pricelinepacificfair.com.au/pbs-safety-net-explained/): In 2026 the PBS Safety Net is $1,748.20 for general patients and $277.20 with a concession card. How to count family scripts, and what you pay after.
 - [Starting a new medicine? Questions to ask your pharmacist](https://pricelinepacificfair.com.au/questions-to-ask-about-a-new-medicine/): What it's for, how to take it, missed doses, side effects, and whether it's safe with your other medicines, alcohol and driving: what to ask before you start.
-- [What can a pharmacist treat in Queensland without a GP?](https://pricelinepacificfair.com.au/what-can-a-pharmacist-treat-queensland/): Trained Queensland pharmacists can treat UTIs, offer contraception consultations and help with reflux, ear infections, school sores, eczema, acne and shingles.
+- [What can a pharmacist treat in Queensland without a GP?](https://pricelinepacificfair.com.au/what-can-a-pharmacist-treat-queensland/): What Queensland pharmacists can treat without a GP, and what we offer at Pacific Fair: UTI treatment and contraception consultations. Plus when to see a GP.
 - [Why your pharmacist asks questions (and sometimes for ID)](https://pricelinepacificfair.com.au/why-pharmacists-ask-questions/): How medicines are grouped in Australia, why pharmacists ask who it's for, why some cold and flu tablets need photo ID, and the rules on early repeats.
 - [Your rights at the pharmacy counter: privacy and choice](https://pricelinepacificfair.com.au/your-rights-at-the-pharmacy/): The Charter of Healthcare Rights at the counter: privacy when you describe symptoms, how your information is protected, generic or brand, and giving feedback.
 
