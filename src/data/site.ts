@@ -230,9 +230,11 @@ export const publicHolidays: PublicHoliday[] = [
   { date: '2027-03-27', name: 'Easter Saturday', open: true },
   { date: '2027-03-28', name: 'Easter Sunday', open: true },
   { date: '2027-03-29', name: 'Easter Monday', open: true },
-  // 2027: Anzac Day is a Sunday and Queensland's public holiday moves to Monday 26 April. The holiday page
-  // asks people to call about the Monday rather than guessing the store's hours.
+  // 2027: Anzac Day is a Sunday and Queensland's public holiday moves to Monday 26 April (qld.gov.au). Jason
+  // (16 Dec 2026) isn't sure yet about the Monday, so Sunday 25 stays closed and the Monday is listed as open with
+  // no confirmed hours: the header and holiday page say to call. Update both lines once he decides.
   { date: '2027-04-25', name: 'Anzac Day', open: false },
+  { date: '2027-04-26', name: 'Anzac Day public holiday', open: true },
   { date: '2027-05-03', name: 'Labour Day', open: true },
   { date: '2027-10-04', name: 'King’s Birthday', open: true },
 ];
