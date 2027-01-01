@@ -21,6 +21,7 @@ PAGES = ROOT / 'src/pages'
 
 sys.path.insert(0, str(ROOT / 'tools'))
 BLOCKED = re.search(r'BLOCKED = \[(.*?)\]', (ROOT / 'tools/check-build.py').read_text(), re.S).group(1)
+BLOCKED = re.sub(r'#[^\n]*', '', BLOCKED)  # skip comments: the Webster note quotes the words to use instead
 BLOCKED = re.findall(r"'([^']+)'", BLOCKED)
 
 cats = re.findall(r"^\s*'([\w-]+)': \{ name:", (ROOT / 'src/data/categories.ts').read_text(), re.M)

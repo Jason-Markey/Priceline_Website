@@ -3,13 +3,15 @@ title: "60-day prescriptions: which medicines, who can get them and what you sav
 description: "Two months' supply for one PBS co-payment: who can get a 60-day script, how to check if your medicine qualifies, and what it saves a general patient."
 seoTitle: "60-day prescriptions explained | Priceline Pacific Fair"
 publishDate: 2026-10-10
-modifiedDate: 2026-10-10
+modifiedDate: 2027-01-01
 category: prescriptions
 author: "Priceline Pharmacy Pacific Fair team"
 reviewer: "Jason Markey"
 tags: ["medicines"]
 relatedServices: ["prescriptions", "medication-reviews"]
 references:
+  - name: "Pharmaceutical Benefits Scheme – What are the current patient fees and charges?"
+    url: "https://www.pbs.gov.au/about/what-is-the-pbs/what-are-the-current-patient-fees-and-charges"
   - name: "healthdirect – Pharmaceutical Benefits Scheme (PBS)"
     url: "https://www.healthdirect.gov.au/pharmaceutical-benefits-scheme-pbs"
   - name: "Australian Government Department of Health, Disability and Ageing – Cheaper medicines"
@@ -24,7 +26,7 @@ references:
     url: "https://www.healthdirect.gov.au/escript-electronic-prescription"
 draft: false
 ---
-A 60-day prescription lets you collect two months' supply of an eligible PBS medicine for one co-payment, instead of one month's. They've been available since September 2023 for people with chronic, stable medical conditions, and your doctor decides whether a 60-day script is right for you. In 2026, with the general PBS co-payment at $25, that can save a general patient up to $150 a year for each eligible medicine.
+A 60-day prescription lets you collect two months' supply of an eligible PBS medicine for one co-payment, instead of one month's. They've been available since September 2023 for people with chronic, stable medical conditions, and your doctor decides whether a 60-day script is right for you. In 2027, with the general PBS co-payment still at $25, that can save a general patient up to $150 a year for each eligible medicine.
 
 If you fill regular scripts with us at Pacific Fair, here's how 60-day prescriptions work, what you'll pay this year and what to ask your GP.
 
@@ -54,9 +56,9 @@ The eligible medicines are set by the Australian Government. The Department of H
 
 The easiest way to check, though, is to ask. Your GP can tell you whether a medicine is eligible, and our pharmacists are happy to look over your current medicines and tell you which ones might be worth raising at your next appointment. Only your prescriber can write a 60-day prescription.
 
-## How much can you save in 2026?
+## How much can you save in 2027?
 
-From 1 January 2026, the PBS co-payment for Medicare card holders dropped from $31.60 to $25. If you have a concession card, the co-payment stays at $7.70, and the Department of Health says it will stay at that level until 2030.
+On 1 January 2026, the PBS co-payment for Medicare card holders dropped from $31.60 to $25, and it's still $25 in 2027. If you have a concession card, the co-payment is $7.70. The PBS says both co-payments will stay the same until 31 December 2029.
 
 Here's what that means for one eligible medicine taken every day for a year:
 
@@ -77,7 +79,7 @@ With twice as much medicine at home, store it as the label directs and out of re
 
 ### The PBS Safety Net
 
-Because you pay fewer co-payments, the Department of Health says you or your family may reach the PBS Safety Net later in the year, or not at all. In 2026 the thresholds are $1,748.20 for general patients and $277.20 for concession card holders, according to Services Australia.
+Because you pay fewer co-payments, the Department of Health says you or your family may reach the PBS Safety Net later in the year, or not at all. In 2027 the thresholds are $1,816.40 for general patients and $277.20 for concession card holders, according to the PBS.
 
 Timing matters too. healthdirect describes a "20-day and 50-day rule": if you have a prescription dispensed more than 10 days early, the payment may not count towards your Safety Net threshold. It's best to fill repeats when you're running low, not well ahead of time. Our [PBS Safety Net guide](/pbs-safety-net-explained/) explains the thresholds and how to track your spending.
 

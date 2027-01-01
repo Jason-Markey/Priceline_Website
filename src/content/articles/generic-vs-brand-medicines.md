@@ -3,7 +3,7 @@ title: "Generic vs brand-name medicines: are they the same?"
 description: "Generics have the same active ingredient in the same amount, checked by the TGA. Why the box looks different, what the PBS brand premium is and how to ask."
 seoTitle: "Generic vs brand medicines | Priceline Pacific Fair"
 publishDate: 2026-10-10
-modifiedDate: 2026-10-29
+modifiedDate: 2027-01-01
 category: prescriptions
 author: "Priceline Pharmacy Pacific Fair team"
 reviewer: "Jason Markey"
@@ -16,6 +16,8 @@ references:
     url: "https://www.healthdirect.gov.au/pharmaceutical-benefits-scheme-pbs"
   - name: "Services Australia – PBS Safety Net thresholds"
     url: "https://www.servicesaustralia.gov.au/pbs-safety-net-thresholds"
+  - name: "Pharmaceutical Benefits Scheme – What are the current patient fees and charges?"
+    url: "https://www.pbs.gov.au/about/what-is-the-pbs/what-are-the-current-patient-fees-and-charges"
   - name: "Australian Government Department of Health, Disability and Ageing – PBS Safety Net and cost savings"
     url: "https://www.health.gov.au/cheaper-medicines/benefits-and-cost-savings?language=en"
   - name: "healthdirect – Medicines safety for older people"
@@ -61,7 +63,7 @@ This is often because of trademark rules, which mean a generic can't simply copy
 
 Many PBS medicines come in several brands. Services Australia notes that when there are two or more brands of the same medicine, they may have different prices, and choosing a more expensive brand may cost you more.
 
-healthdirect calls this extra cost a brand price premium. If you prefer the original brand, you may need to pay it in addition to your PBS co-payment. In 2026 that co-payment is up to $25 for general patients and up to $7.70 for concession card holders.
+healthdirect calls this extra cost a brand price premium. If you prefer the original brand, you may need to pay it in addition to your PBS co-payment. In 2027 that co-payment is still up to $25 for general patients and up to $7.70 for concession card holders.
 
 The premium doesn't disappear once you reach the PBS Safety Net either. The Department of Health says that brand premiums still apply after you reach the Safety Net. To reduce what you spend, healthdirect suggests asking your pharmacist to suggest an alternative, which will be a generic with the same active ingredient.
 

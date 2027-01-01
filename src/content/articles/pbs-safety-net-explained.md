@@ -1,15 +1,19 @@
 ---
-title: "PBS Safety Net 2026: thresholds, tracking and what you pay after"
-description: "In 2026 the PBS Safety Net is $1,748.20 for general patients and $277.20 with a concession card. How to count family scripts, and what you pay after."
-seoTitle: "PBS Safety Net 2026 thresholds: $1,748.20 and $277.20"
+title: "PBS Safety Net 2027: thresholds, tracking and what you pay after"
+description: "In 2027 the PBS Safety Net is $1,816.40 for general patients and $277.20 with a concession card. How to count family scripts, and what you pay after."
+seoTitle: "PBS Safety Net 2027 thresholds: $1,816.40 and $277.20"
 publishDate: 2026-10-10
-modifiedDate: 2026-10-10
+modifiedDate: 2027-01-01
 category: prescriptions
 author: "Priceline Pharmacy Pacific Fair team"
 reviewer: "Jason Markey"
 tags: ["medicines", "seniors"]
 relatedServices: ["prescriptions", "medication-packing"]
 references:
+  - name: "Pharmaceutical Benefits Scheme – What are the current patient fees and charges?"
+    url: "https://www.pbs.gov.au/about/what-is-the-pbs/what-are-the-current-patient-fees-and-charges"
+  - name: "Pharmaceutical Benefits Scheme – Fees, Patient Contributions and Safety Net Thresholds"
+    url: "https://www.pbs.gov.au/healthpro/explanatory-notes/front/fee"
   - name: "Services Australia – PBS Safety Net thresholds"
     url: "https://www.servicesaustralia.gov.au/pbs-safety-net-thresholds"
   - name: "Australian Government Department of Health, Disability and Ageing – PBS Safety Net and cost savings"
@@ -20,25 +24,27 @@ references:
     url: "https://www.healthdirect.gov.au/pharmaceutical-benefits-scheme-pbs"
 draft: false
 ---
-The PBS Safety Net cuts what you and your family pay for PBS medicines once you've spent a set amount in a calendar year. In 2026, the threshold is $1,748.20 for general patients and $277.20 for concession card holders. Once you reach it and have a PBS Safety Net card, general patients pay up to $7.70 per PBS medicine, and concession card holders get their PBS medicines free for the rest of the year.
+The PBS Safety Net cuts what you and your family pay for PBS medicines once you've spent a set amount in a calendar year. In 2027, the threshold is $1,816.40 for general patients and $277.20 for concession card holders. Once you reach it and have a PBS Safety Net card, general patients pay up to $7.70 per PBS medicine, and concession card holders get their PBS medicines free for the rest of the year.
 
-Everything resets on 1 January. Below we explain the 2026 figures, how your spending is recorded, how family scripts can be combined and how to apply for the card. If you fill your scripts with us at Pacific Fair, we're happy to help you keep track.
+Everything resets on 1 January. Below we explain the 2027 figures, how your spending is recorded, how family scripts can be combined and how to apply for the card. If you fill your scripts with us at Pacific Fair, we're happy to help you keep track.
 
-## What are the PBS Safety Net thresholds in 2026?
+## What are the PBS Safety Net thresholds in 2027?
 
-These are the figures Services Australia lists from 1 January 2026:
+These are the figures the PBS lists from 1 January 2027:
 
 | | General patient | Concession card holder |
 | --- | --- | --- |
 | Co-payment before you reach the Safety Net | Up to $25.00 per medicine | Up to $7.70 per medicine |
-| Safety Net threshold for 2026 | $1,748.20 | $277.20 |
+| Safety Net threshold for 2027 | $1,816.40 | $277.20 |
 | What you pay after reaching it (with a Safety Net card) | Up to $7.70 per medicine | Free |
 
-The general co-payment dropped from $31.60 to $25 on 1 January 2026, and the Department of Health says the concession co-payment will stay at $7.70 until 2030.
+The general threshold rose in line with inflation (CPI), from $1,748.20 in 2026. The concession threshold is unchanged at $277.20.
+
+The general co-payment dropped from $31.60 to $25 on 1 January 2026. The PBS says both the $25 general co-payment and the $7.70 concession co-payment will stay the same until 31 December 2029, and will be adjusted in line with inflation each year from 2030.
 
 ### How many scripts is that?
 
-If every script cost the full co-payment, a general patient would reach the threshold at about 70 scripts in a year, and a concession card holder at 36. Many people get there sooner when the whole family's scripts are counted together.
+If every script cost the full co-payment, a general patient would reach the threshold at about 73 scripts in a year, and a concession card holder at 36. Many people get there sooner when the whole family's scripts are counted together.
 
 On the other hand, the Department of Health notes that with the lower co-payment and [60-day prescriptions](/60-day-prescriptions-explained/), you or your family may reach the Safety Net later in the year, or not at all. That's because you're paying less along the way.
 
@@ -56,7 +62,7 @@ A few tips:
 
 ### Can you combine family members' scripts?
 
-Yes. The Department of Health describes the 2026 threshold as applying when "you or your family" spend over $1,748.20 on PBS medicines in a year, and healthdirect notes the Safety Net may apply if you and your family take several regular PBS medicines.
+Yes. The PBS says the same Safety Net threshold applies to a family unit, whether that's one person, a couple or a family with dependent children. healthdirect notes the Safety Net may apply if you and your family take several regular PBS medicines.
 
 Ask your pharmacist or Services Australia which family members can be included in your record. Then try to fill everyone's scripts at the same pharmacy, or list them all on the one form, so nothing is missed.
 
